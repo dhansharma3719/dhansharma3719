@@ -1,13 +1,13 @@
 # Hi, I'm Dhan Sharma 👋
 
-CS Student at Michigan State University (Class of 2028), 
-focused on building software for real-world physical systems. My interests 
-lie at the intersection of computer science and engineering spanning 
-automotive software, automation, control systems, and production technology. 
-I have hands-on experience in GPS signal processing, telematics, and 
-wireless communication from my internship at Amantya Technologies, where I 
-developed and benchmarked modulation scheme prototypes. I enjoy solving 
-problems where code directly impacts how machines and systems behave in the 
+CS Student at Michigan State University (Class of 2028) with a 3.65 GPA,
+focused on building software for real-world physical systems. My interests
+lie at the intersection of computer science and engineering — spanning
+automotive software, automation, control systems, and production technology.
+I have hands-on experience in GPS signal processing, telematics, and
+wireless communication from my internship at Amantya Technologies, where I
+developed and benchmarked modulation scheme prototypes. I enjoy solving
+problems where code directly impacts how machines and systems behave in the
 real world.
 
 ---
@@ -24,16 +24,18 @@ real world.
 ## 📌 Featured Projects
 | Project | Description | Tech |
 |---|---|---|
-| GPS Signal Processing Simulation | Simulated GPS modulation schemes to evaluate signal accuracy under varying noise conditions | Python, NumPy |
-| Automated Data Management System | Automated data ingestion and reporting workflows across 1000+ records with validation and error handling | Python, SQL, JSON |
-| Turn-Based Strategy Game | Strategy game with AI behavior and event-driven logic using OOP and custom data structures | Python |
+| [Autonomous Game AI Agent](https://github.com/dhansharma3719/autonomous-game-agent-cpp) | Stage-aware AI agent navigating a 6-stage terminal game using vision processing, memory, and backtracking | C++20 |
+| [UNO Card Game](https://github.com/dhansharma3719/uno-card-game-python) | Full UNO game with all card mechanics — reverse, skip, draw 2/4, wild, multi-player support | Python |
+| [Student Grade Management System](https://github.com/dhansharma3719/student-grade-management-system) | Multi-subject grade analysis system with file I/O, statistics, and a 7-option menu interface | Python |
+| [Bank Account System](https://github.com/dhansharma3719/bank-account-system-cpp) | Bank account simulator with compound interest, date parsing, overdraft handling | C++ |
+| [C++ Algorithms & Utilities](https://github.com/dhansharma3719/cpp-algorithms) | Collection of algorithms including location encoding, snake matrix, Fibonacci comparison, and a 40-function vector library | C++20 |
 
 ---
 
 ## 🎯 What I'm Currently Working On
 - Building projects at the intersection of software and physical systems
 - Exploring computer vision and autonomous systems
-- Preparing for undergraduate research in CNN-based visual localization
+- Pursuing undergraduate research in CNN-based visual localization at MSU
 
 ---
 
