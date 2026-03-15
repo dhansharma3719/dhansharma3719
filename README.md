@@ -15,6 +15,7 @@ real world.
 ## 🛠️ Tech Stack
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
+![Flask](https://img.shields.io/badge/-Flask-000000?style=flat&logo=flask&logoColor=white)
 ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=black)
@@ -25,9 +26,10 @@ real world.
 | Project | Description | Tech |
 |---|---|---|
 | [Autonomous Game AI Agent](https://github.com/dhansharma3719/autonomous-game-agent-cpp) | Stage-aware AI agent navigating a 6-stage terminal game using vision processing, memory, and backtracking | C++20 |
+| [Flask User Auth API](https://github.com/dhansharma3719/flask-user-auth-api) | REST API with JWT authentication, SHA-256 password hashing, and SQL injection protection — all implemented from scratch | Python, Flask, SQLite |
 | [UNO Card Game](https://github.com/dhansharma3719/uno-card-game-python) | Full UNO game with all card mechanics — reverse, skip, draw 2/4, wild, multi-player support | Python |
 | [Student Grade Management System](https://github.com/dhansharma3719/student-grade-management-system) | Multi-subject grade analysis system with file I/O, statistics, and a 7-option menu interface | Python |
-| [Bank Account System](https://github.com/dhansharma3719/bank-account-system-cpp) | Bank account simulator with compound interest, date parsing, overdraft handling | C++ |
+| [Bank Account System](https://github.com/dhansharma3719/bank-account-system-cpp) | Bank account simulator with compound interest, date parsing, and overdraft handling | C++ |
 | [C++ Algorithms & Utilities](https://github.com/dhansharma3719/cpp-algorithms) | Collection of algorithms including location encoding, snake matrix, Fibonacci comparison, and a 40-function vector library | C++20 |
 
 ---
