@@ -1,6 +1,6 @@
 # Hi, I'm Dhan Sharma 👋
 
-CS Student at Michigan State University (Class of 2028) with a 3.65 GPA,
+CS Student at Michigan State University (Class of 2028),
 focused on building software for real-world physical systems. My interests
 lie at the intersection of computer science and engineering — spanning
 automotive software, automation, control systems, and production technology.
